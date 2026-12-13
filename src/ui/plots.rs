@@ -1,3 +1,7 @@
+/*
+ * Copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
 use eframe::egui;
 use egui::{Color32, Margin, RichText, Rounding, Stroke, Vec2};
 use egui_plot::{Bar, BarChart, HLine, Line, Plot, PlotPoint, PlotPoints, Text, VLine};

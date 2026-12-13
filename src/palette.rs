@@ -1,3 +1,7 @@
+/*
+ * Copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
 use egui::Color32;
 
 pub const BG:         Color32 = Color32::from_rgb(255, 255, 255);

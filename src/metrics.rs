@@ -5,13 +5,13 @@
  *            Pearson lag-1 circular serial correlation, average Hamming
  *            weight, and n-gram uniqueness ratio over arbitrary byte slices.
  *
- * @copyright  (C) Core Labs
+ * @copyright  (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
  *             All rights reserved.
  *
  * @author     Manoel Serafim
  * @email      manoel.serafim@proton.me
  * @github     https://github.com/manoel-serafim
- * SPDX-License-Identifier: GPL-3.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 use std::collections::HashSet;

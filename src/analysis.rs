@@ -11,13 +11,13 @@
  *            so the expected baseline for uniform random data is 1.0, making
  *            y-axis scales human-readable across all window sizes.
  *
- * @copyright  (C) Core Labs
+ * @copyright  (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
  *             All rights reserved.
  *
  * @author     Manoel Serafim
  * @email      manoel.serafim@proton.me
  * @github     https://github.com/manoel-serafim
- * SPDX-License-Identifier: GPL-3.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 use std::fs;
