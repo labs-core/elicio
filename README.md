@@ -23,7 +23,7 @@ cargo test
 
 Primary commands:
 
-- `cargo run --release` — launches the `ELICIO` GUI window (UNVERIFIED in headless environment).
+- `cargo run --release` — launches the `ELICIO` GUI window.
 - `cargo test` — runs unit tests for padding-region detection.
 
 Minimal verification example:
