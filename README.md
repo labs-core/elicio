@@ -1,5 +1,9 @@
 # ELICIO
 
+[![CI](https://github.com/labs-core/elicio/actions/workflows/rust.yml/badge.svg)](https://github.com/labs-core/elicio/actions/workflows/rust.yml)
+![Standard](https://img.shields.io/badge/Rust-2021-blue)
+![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-green)
+
 Desktop statistical analyzer for raw binary files written in Rust (`eframe` / `egui`).
 
 ## Purpose
